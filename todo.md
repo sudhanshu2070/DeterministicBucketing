@@ -1,0 +1,6 @@
+- Add dynamic experiment creation
+- Add metrics endpoint
+- Add weighted traffic rollout
+- Add Prometheus support
+- Add Redis caching
+- Add experiment expiration
