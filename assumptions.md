@@ -1,0 +1,5 @@
+- Single active experiment
+- Equal traffic split
+- No authentication
+- Local Docker execution only
+- user_id uniquely identifies a user
